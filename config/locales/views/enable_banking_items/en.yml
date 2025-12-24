@@ -1,6 +1,8 @@
 ---
 en:
   enable_banking_items:
+    select_bank:
+      search_placeholder: Search by bank name or BIC...
     authorize:
       authorization_failed: Failed to initiate authorization
       bank_required: Please select a bank.
